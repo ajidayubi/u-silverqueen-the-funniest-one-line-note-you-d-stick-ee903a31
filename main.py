@@ -4,7 +4,8 @@
 The note is a single glanceable line: a small costly kindness first
 (the dry towel and the last of the hot water are saved for the reader),
 then the dry joke that the mirror swears their bedhead looks
-intentional, closing with a warm send-off. Deterministic, stdlib only.
+intentional, closing with a warm send-off. Deterministic, stdlib only,
+and safe to launch from any working directory.
 """
 import os
 from pathlib import Path
